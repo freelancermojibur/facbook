@@ -77,3 +77,5 @@
 @media (max-width:767px){.svc-cards,.svc-steps{grid-template-columns:1fr}.svc-form{padding:20px}.svc-table th,.svc-table td{padding:12px 14px}.svc-lead{font-size:1rem}.svc-card{padding:20px}}
 @media (max-width:560px){.svc-facts{padding:32px 0 0}.svc-facts-card{padding:18px;border-radius:14px}.svc-facts-grid{grid-template-columns:1fr;gap:12px}.svc-facts-card h2+p{display:none}}
 @media (prefers-reduced-motion:reduce){.svc-rows li{animation:none;opacity:1}}
+@media (max-width:767px){.svc .section{padding:44px 0}.svc .section-head{margin-bottom:22px}.svc-card{padding:16px 18px;gap:6px}.svc-cards,.svc-two,.svc-steps{gap:12px}.svc-box{padding:18px}.svc-list{gap:8px;font-size:.95rem}.svc-shot img{aspect-ratio:16/9}.svc-step .dot{width:40px;height:40px;margin-bottom:10px;font-size:.95rem}.svc-quote{padding:16px 18px;margin-top:20px}.svc-quote p{font-size:1rem}.svc-table{font-size:.9rem;min-width:520px}.svc-ask-grid,.svc-faq{gap:22px}.svc .page-hero{padding-bottom:36px}}
+@media (max-width:560px){.svc-hero-grid>.svc-win{display:none}.svc-trust{margin-top:20px}}
